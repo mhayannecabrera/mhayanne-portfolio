@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mhay Portfolio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="fixed-top">
+      <nav class="navbar navbar-expand-md sticky-top px-1 py-2 py-md-4 px-md-4">
+        <div class="container-fluid px-md-3">
+          <!-- Brand -->
+          <a class="navbar-brand fw-bold" href="#"
+            >MAC <span style="color: #e0f901">◡̈</span></a
+          >
+
+          <!-- Toggler -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Nav links -->
+          <div class="collapse navbar-collapse fc" id="mainNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-3">
+              <li class="nav-item">
+                <a href="#home" class="nav-link">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a href="#about" class="nav-link">ABOUT</a>
+              </li>
+              <li class="nav-item">
+                <a href="#certifications" class="nav-link">CERTIFICATIONS</a>
+              </li>
+              <li class="nav-item">
+                <a href="#projects" class="nav-link">PROJECTS</a>
+              </li>
+              <li class="nav-item">
+                <a href="#contact" class="nav-link">CONTACT</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        id="home"
+        class="d-flex align-items-center justify-content-center"
+      >
+        <div class="container text-center">
+          <div class="mb-4">
+            <img
+              class="oyam img-fluid rounded-circle shadow-lg mb-4"
+              src="imgbackground.jpg"
+              alt="Profile"
+              width="150"
+              height="150"
+            />
+          </div>
+
+          <h1 class="display-1 fw-bold text-uppercase">Mhay Anne Cabrera</h1>
+          <p class="lead mx-auto mb-4" style="max-width: 600px">
+            "As an IT student, I am proud to learn, grow, and improve every
+            single day because I firmly believe that every expert was once a
+            beginner."
+          </p>
+
+          <a href="#contact" class="btn btn-custom px-5 py-3 rounded-pill">
+            <ion-icon name="mail-outline" class="align-middle me-2"></ion-icon
+            >Contact Me
+          </a>
+        </div>
+      </section>
+
+      <section
+        id="about"
+        class="pb-5 border-b"
+        style="background-color: #ddd9d0"
+      >
+        <div class="container container-about mx-auto col-xxl-10 py-5">
+          <div
+            class="row flex-lg-row-reverse justify-content-center align-items-center gx-lg-5 py-3 py-lg-5"
+          >
+            <div class="col-10 col-sm-8 col-lg-6 text-center mb-4 mb-lg-0">
+              <img
+                src="mhayanne.png"
+                class="d-block mx-auto img-fluid rounded shadow-lg"
+                alt="Mhay Anne"
+                loading="lazy"
+              />
+            </div>
+            <div class="col-lg-6 pe-lg-5 px-5">
+              <p
+                class="text-dark fs-custom who m-2 mt-lg-0 mb-2 text-uppercase"
+              >
+                who am i?
+              </p>
+              <h1 class="display-6 fw-bold lh-1 mb-3 text-dark text-uppercase">
+                ABOUT ME
+              </h1>
+              <p class="text-dark lead text-secondary">
+                <strong>I am an IT Student</strong> studying
+                <strong>Bachelor of Science in Information Technology</strong>,
+                currently focused on Java, JavaScript, CSS, C#, and HTML.
+              </p>
+              <p class="text-dark lead">
+                I enjoy designing with Figma and UI tools. I am 21 years old,
+                dedicated to mastering the evolving world of technology.
+              </p>
+              <p class="mt-4">
+                <i class="text-dark text-muted h5"
+                  >"To grow and succeed in the IT field by learning, improving
+                  my skills, and never giving up."</i
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="vh-100 d-flex align-items-center"
+        style="background-color: #cfc9bc"
+      >
+        <div class="container container-stack p-4 rounded-4 shadow-lg">
+          <div class="row mb-2">
+            <div class="col-12 text-center">
+              <h2 class="fw-bold text-uppercase display-5">My Tech Stack</h2>
+            </div>
+          </div>
+
+          <div class="stack-category mb-3">
+            <p class="text-muted small text-uppercase mb-1 fw-bold">Frontend</p>
+
+            <div class="d-flex flex-wrap gap-2">
+              <div class="tech-badge">
+                <ion-icon name="logo-html5" class="html-color"></ion-icon> HTML
+              </div>
+
+              <div class="tech-badge">
+                <ion-icon name="logo-css3" class="css-color"></ion-icon> CSS
+              </div>
+
+              <div class="tech-badge">
+                <ion-icon name="logo-javascript" class="js-color"></ion-icon>
+
+                JavaScript
+              </div>
+              <div class="tech-badge">
+                <img
+                  src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg"
+                  alt="Bootstrap"
+                  width="20"
+                  height="20"
+                  class="me-2"
+                />
+                Bootstrap
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-category mb-3">
+            <p class="text-muted small text-uppercase mb-1 fw-bold">Backend</p>
+
+            <div class="d-flex justify-content-center justify-content-md-start">
+              <div class="tech-badge">
+                <ion-icon name="code-slash" class="csharp-color"></ion-icon>
+                C#
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-category mb-3">
+            <p class="text-muted small text-uppercase mb-1 fw-bold">Tools</p>
+
+            <div class="d-flex flex-wrap gap-2">
+              <div class="tech-badge">
+                <ion-icon name="logo-github" class="white-color"></ion-icon>
+
+                GitHub
+              </div>
+
+              <div class="tech-badge">
+                <ion-icon name="logo-figma" class="figma-color"></ion-icon>
+
+                Figma
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-category mb-3">
+            <p class="text-muted small text-uppercase mb-1 fw-bold">
+              Systems & Infrastructure
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <div class="tech-badge">
+                <ion-icon
+                  name="git-network-outline"
+                  class="infra-color"
+                ></ion-icon>
+                Network Cabling
+              </div>
+
+              <div class="tech-badge">
+                <ion-icon
+                  name="hardware-chip-outline"
+                  class="infra-color"
+                ></ion-icon>
+                Router Configuration
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="projects"
+        class="py-3 border-b"
+        style="background-color: #ddd9d0"
+      >
+        <div class="container col-xxl-8 p-5">
+          <div class="col-12 text-center">
+            <h2 class="fw-bold text-uppercase display-5 mb-4">My Projects</h2>
+          </div>
+          <div class="row g-4">
+            <!-- Project Card 1 -->
+            <div class="col-md-6">
+              <div class="project-card shadow-lg">
+                <div class="project-img-container">
+                  <img src="f10play.png" alt="f10play" />
+                </div>
+                <div class="project-content">
+                  <span class="project-tag">School Project</span>
+                  <h3 class="project-title">f10play</h3>
+                  <p class="project-description mb-3">
+                    The <strong>f10play</strong> system helps users manage music
+                    playlists by organizing songs properly, making it easy to
+                    add, remove, and play songs using a well‑structured program
+                    design.
+                  </p>
+
+                  <div class="d-flex flex-wrap gap-2 mb-2 p-tech-stack">
+                    <span class="tech-stack-2 px-2 py-1">C#</span>
+                    <span class="tech-stack-2 px-2 py-1">NetBeans</span>
+                    <span class="tech-stack-2 px-2 py-1">Java</span>
+                    <span class="tech-stack-2 px-2 py-1">Figma</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="col-md-6">
+              <div class="project-card shadow-lg">
+                <div class="project-img-container">
+                  <img src="possystem.png" alt="f10play" />
+                </div>
+                <div class="project-content">
+                  <span class="project-tag">School Project</span>
+                  <h3 class="project-title">
+                    Babybond Ultrasound Clinic POS Inventory System (POS)
+                  </h3>
+                  <p class="project-description mb-3">
+                    <strong>Point of Sale (POS)</strong>
+                    system is a digital tool used to record, process, and
+                    monitor the usage and issuance of items in real time,
+                    especially those connected to the clinic’s inventory.
+                  </p>
+
+                  <div class="d-flex flex-wrap gap-2 mb-2 p-tech-stack">
+                    <span class="tech-stack-2 px-2 py-1">C#</span>
+                    <span class="tech-stack-2 px-2 py-1">NetBeanss</span>
+                    <span class="tech-stack-2 px-2 py-1">Java</span>
+                    <span class="tech-stack-2 px-2 py-1">Figma</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="certifications"
+        class="py-5"
+        style="background-color: #cfc9bc"
+      >
+        <div class="container timeline-container p-5 rounded-5 shadow-lg bg">
+          <div class="mb-5">
+            <h2
+              class="display-5 fw-bold mb-0 text-uppercase text-center text-white"
+            >
+              Certifications
+            </h2>
+          </div>
+
+          <div class="timeline-wrapper">
+            <a
+              href="https://www.linkedin.com/in/mhay-anne-cabrera-713674391/overlay/Certifications/1643898721/treasury/?profileId=ACoAAGBibf8Bv9ihBbK_N4TmN6Zh4G1Q45LKe34"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-decoration-none"
+            >
+              <div class="timeline-item p-4 mb-4 rounded-4 position-relative">
+                <div class="d-flex justify-content-between align-items-start">
+                  <div>
+                    <h4 class="fw-bold h5 mb-1 text-white">
+                      SD, MM, PP, FI, CO Modules of SAP S/4HANA using Global
+                      Bike
+                    </h4>
+                    <p
+                      class="text-accent small mb-1 fw-semibold"
+                      style="color: #e0f901"
+                    >
+                      STI College, Philippines
+                    </p>
+                    <p
+                      class="text-secondary x-small mb-0"
+                      style="color: #f0ede8"
+                    >
+                      Certificate of Participation
+                    </p>
+                  </div>
+                  <div class="text-end">
+                    <span class="text-date small" style="color: #f0ede8"
+                      >Issued Jun 2025</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="min-vh-100 d-flex align-items-center"
+        style="background-color: #ddd9d0"
+      >
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+              <div
+                class="p-4 p-md-5 rounded-5 shadow-lg"
+                style="background-color: #11190c"
+              >
+                <div class="text-center mb-4">
+                  <h2 class="fw-bold text-uppercase text-white">
+                    Get In <span style="color: #e0f901">Touch</span>
+                  </h2>
+                </div>
+
+                <form>
+                  <div class="mb-3">
+                    <label
+                      class="form-label text-white-50 small text-uppercase fw-bold"
+                      >Name</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      placeholder="Enter your full name"
+                      required
+                    />
+                  </div>
+
+                  <div class="mb-3">
+                    <label
+                      class="form-label text-white-50 small text-uppercase fw-bold"
+                      >Email</label
+                    >
+                    <input
+                      type="email"
+                      class="form-control custom-input"
+                      placeholder="name@example.com"
+                      required
+                    />
+                  </div>
+
+                  <div class="mb-4">
+                    <label
+                      class="form-label text-white-50 small text-uppercase fw-bold"
+                      >Message</label
+                    >
+                    <textarea
+                      class="form-control custom-input"
+                      rows="4"
+                      placeholder="How can I help you?"
+                      required
+                    ></textarea>
+                  </div>
+
+                  <div class="text-center">
+                    <button
+                      type="submit"
+                      class="btn btn-contact px-5 py-3 rounded-pill fw-bold text-uppercase d-inline-flex align-items-center"
+                    >
+                      <span>Send Message</span>
+                      <ion-icon name="send-outline" class="ms-3"></ion-icon>
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg text-white py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+            <span class="fs-5 fw-bold" style="color: #e0f901">MAC ◡̈</span>
+          </div>
+
+          <div class="col-md-4 text-center mb-3 mb-md-0">
+            <p class="text-light mb-0 opacity-50">
+              &copy; 2026 Mhay Anne Cabrera
+            </p>
+          </div>
+
+          <div class="col-md-4 text-center text-md-end">
+            <a
+              href="https://www.linkedin.com/in/mhay-anne-cabrera-713674391/"
+              class="text-white mx-2 fs-3 text-decoration-none"
+            >
+              <ion-icon name="logo-linkedin" style="color: #e0f901"></ion-icon>
+            </a>
+            <a
+              href="https://github.com/mhayannecabrera"
+              class="text-white mx-2 fs-3 text-decoration-none"
+            >
+              <ion-icon name="logo-github" style="color: #e0f901"></ion-icon>
+            </a>
+            <a
+              href="mailto:youremail@gmail.com"
+              class="text-white mx-2 fs-3 text-decoration-none"
+            >
+              <ion-icon name="mail-outline" style="color: #e0f901"></ion-icon>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+  </body>
+</html>
